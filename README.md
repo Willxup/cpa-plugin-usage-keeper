@@ -87,7 +87,7 @@ flow.
 
 ## Build
 
-Requires Go 1.26.10 and a C compiler for the target platform.
+Use Go 1.26.x (minimum 1.26.10) and a C compiler for the target platform.
 
 ```bash
 make test
